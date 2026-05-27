@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CS2 Buy Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="t-side">
+
+
+
+<div id="sideSelection" class="side-screen active">
+
+    <div class="overlay"></div>
+
+    <div class="side-wrapper">
+
+        <h1>вибери сторону</h1>
+
+        <div class="sides">
+
+            <div
+                class="side-card ct"
+                onclick="selectSide('CT')"
+            >
+
+                <img src="ct.png">
+
+                <div class="side-info">
+
+                    <h2>
+                        контр-террористи
+                    </h2>
+
+                    <p>
+                        дефузять бомбу
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div
+                class="side-card t"
+                onclick="selectSide('T')"
+            >
+
+                <img src="t.png">
+
+                <div class="side-info">
+
+                    <h2>
+                        террористи
+                    </h2>
+
+                    <p>
+                        закладують бомбу
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<header>
+
+    <div class="logo">
+        CS2 BUY MENU
+    </div>
+
+    <div class="hud-right">
+
+        <div class="money">
+            $4750
+        </div>
+
+        <button id="changeSide">
+            вибрати іншу сторону
+        </button>
+
+        <button id="cartBtn">
+            CART (
+            <span id="cartCount">
+                0
+            </span>
+            )
+        </button>
+
+    </div>
+
+</header>
+
+
+<main class="cs-buy-menu">
+
+
+    <div class="buy-column">
+
+        <div class="column-title">
+            амуніція
+        </div>
+
+        <div id="equipmentColumn"></div>
+
+    </div>
+
+    <div class="buy-column">
+
+        <div class="column-title">
+            пістолети
+        </div>
+
+        <div id="pistolsColumn"></div>
+
+    </div>
+
+
+    <div class="buy-column">
+
+        <div class="column-title">
+            середні
+        </div>
+
+        <div id="midColumn"></div>
+
+    </div>
+
+
+    <div class="buy-column">
+
+        <div class="column-title">
+            гвинтівки
+        </div>
+
+        <div id="riflesColumn"></div>
+
+    </div>
+
+
+    <div class="buy-column">
+
+        <div class="column-title">
+            гранати
+        </div>
+
+        <div id="grenadesColumn"></div>
+
+    </div>
+
+</main>
+
+
+
+<div id="cartModal" class="modal">
+
+    <div class="cart-box">
+
+        <h2>
+            ПОКУПКА
+        </h2>
+
+        <div id="cartItems"></div>
+
+        <button id="buyBtn">
+            ПІДТВЕРДЖЕННЯ ПОКУПКИ
+        </button>
+
+    </div>
+
+</div>
+
+<div id="purchasePopup" class="purchase-popup">
+
+    <div class="purchase-overlay"></div>
+
+    <div class="purchase-content">
+
+        <h2>  
+            ДЯКУЄМО ЗА ПОКУПКУ
+        </h2>
+
+        <p id="purchaseText">
+            Ваше спорядження готове.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
